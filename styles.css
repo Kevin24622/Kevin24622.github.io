@@ -1,0 +1,105 @@
+h1 {
+    font-size: 50px;   
+    font-weight: bold;
+    text-align: center;
+}
+h2 {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+body {
+    background-color: #af0000;
+}
+
+section {
+    background-color: #004f94;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}    
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li {
+     margin: 1px;
+}
+nav ul li a {
+    text-decoration: none;
+    background: rgb(0, 87, 117);
+    color:#ffffff;
+    padding: 10px;
+    display: block;
+    border-radius: 5px;
+}
+nav ul li a:hover {
+  background:#333;
+  color: #ff0000;
+}
+
+header {
+    background-color: #fff;
+    padding: 10px 0;
+    background-image:url("Imagen/poster\ 2.jpg") ;
+    height: 400px;
+    background-size: cover;
+    background-position: 10%;
+    border-bottom: 10px solid #676767;
+    position:relative;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 4fr 8fr;
+    grid-template-rows: auto;
+    grid-template-areas: 
+    "section1 section1 "
+    "section2 section3 "
+    "section2 section3";
+    gap: 10px;
+}
+section:nth-of-type(1) {
+     grid-area: section1;
+    
+    color:#000000;
+    padding: 10px;
+    
+   
+}
+section:nth-of-type(2){
+    grid-area: section2;
+}
+section:nth-of-type(3){
+    grid-area: section3;
+}
+section:nth-of-type(4){
+    grid-area: section4;
+}
+
+ section:nth-of-type(4) ul {
+        list-style-type: none;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-evenly;
+       }
+       section:nth-of-type(4) ul li{
+        border: 1px solid #000;
+        flex: 0 0 80px;
+       }
+       section:nth-of-type(4) span{
+        display: block;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid #000;
+       }
+       section:nth-of-type(4) ul li span:nth-of-type(1){
+        background: #ddd;
+       }
+       section:nth-of-type(4) ul li span:nth-of-type(2){
+        background: #000;
+        color: #fff;
+       }

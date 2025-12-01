@@ -1,0 +1,73 @@
+h1 {
+    font-size: 50px;   
+    font-weight: bold;
+    text-align: center;
+}
+h2 {
+    font-size: 35px;
+    font-weight: bold;
+}
+body {
+    background-color: #ffb237;
+}
+
+section {
+    background-color: #555;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+main{
+    display: grid;
+    grid-template-columns: 4fr 8fr;
+    grid-template-rows: auto;
+    grid-template-areas: 
+    "section1 section2 "
+    "section1 section2 "
+    "section3 section3";
+    gap: 10px;
+}
+
+section:nth-of-type(1){
+    grid-area: section1;
+    background: #555;
+    color:#fff;
+}
+section:nth-of-type(2){
+    grid-area: section2;
+    color:#fff;
+}
+section:nth-of-type(3){
+    grid-area: section3;
+    color:#fff;
+}
+section:nth-of-type(4){
+    grid-area: section4;
+    color:#fff;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li {
+     margin: 1px;
+}
+nav ul li a {
+    text-decoration: none;
+    background: rgb(55, 55, 55);
+    color:#ffffff;
+    padding: 10px;
+    display: block;
+    border-radius: 5px;
+}
+nav ul li a:hover {
+  background:#333;
+  color: #ffb237;
+}
+.imagen {
+    height: 300px;     
+    object-fit: cover; 
+}
